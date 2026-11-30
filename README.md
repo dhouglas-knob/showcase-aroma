@@ -1,44 +1,51 @@
-# showcase-assados
+# Showcase Aroma
 
-This template should help get you started developing with Vue 3 in Vite.
+## Sobre o projeto
 
-## Recommended IDE Setup
+O Showcase Aroma é uma aplicação web desenvolvida em Vue.js, com o objetivo de divulgar um empreendimento familiar no segmento de salgados assados.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+A proposta do projeto é oferecer uma vitrine digital para apresentar os produtos, divulgar o empreendimento e aproximar a marca de seus clientes.
 
-## Recommended Browser Setup
+## Tecnologias utilizadas
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+- Vue.js
+- JavaScript
+- HTML
+- CSS
+- Vite
 
-## Customize configuration
+## Como executar o projeto
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+Clone o repositório:
 
-## Project Setup
+```bash
+git clone https://github.com/dhouglas-knob/showcase-aroma.git
+```
 
-```sh
+Acesse o diretório:
+
+```bash
+cd showcase-aroma
+```
+
+Instale as dependências:
+
+```bash
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+Execute a aplicação:
 
-```sh
+```bash
 npm run dev
 ```
 
-### Compile and Minify for Production
+## Status do projeto
 
-```sh
-npm run build
-```
+Em desenvolvimento.
 
-### Lint with [ESLint](https://eslint.org/)
+## Licença
 
-```sh
-npm run lint
-```
+Projeto de autoria própria, com todos os direitos reservados. A reprodução, distribuição ou reutilização do código-fonte depende de autorização do autor, ressalvadas as permissões legais e os termos da plataforma.
+
+Consulte o arquivo [LICENSE](LICENSE) para mais informações.
